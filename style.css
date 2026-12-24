@@ -1,0 +1,103 @@
+html {
+  scroll-behavior: smooth;
+}
+body{
+    font-family: serif;
+}
+.column{
+    width: 130px;
+    color: white;
+}
+.break{
+    width: 300px;
+    height: 2px;
+    border-radius: 9999px;
+}
+.border-outer{
+    border-color: #557ead;
+}
+
+.container-cards{
+    width: 100%;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)),
+    url(https://i.pinimg.com/736x/b4/d7/9e/b4d79e1d369c7711ede6742507ada906.jpg);
+}
+.main-card{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.card-img{
+    height: 180px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.card-body{
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.title-text{
+    color: #273250;
+}
+.links{
+    color: #273250;
+}
+.main-box{
+    width: 300px;
+    height: auto;
+}
+.img-fixed-text{
+    background-color: #273250;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    top: -2px;
+    left: -3px;
+}
+.main-card{
+    background-color: #273250;
+    color: white;
+}
+.img-overlay{
+    height: 640px;
+}
+.hero-img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border: 0;
+}
+.container-fluid-hero2{
+    height: 300px;
+}
+
+.img-overlay .card-img-overlay {
+    z-index: 2;
+}
+.overlay-main-text{
+    color: white;
+}
+.overlay-main-title{
+    font-size: 3rem;
+    color: white;
+    font-weight: bold;
+}
+.banner{
+    width: 750px;
+    height: 200px;
+    background-color: #36645c97;
+    color: #b9ebe2;
+    border: 0px;
+
+}
+#backtotop{
+    position: fixed;
+    right: 10px; bottom: 10px;
+    width: 50px;
+    animation: enlarge 0.7s linear infinite alternate;
+    z-index: 10;
+ }
